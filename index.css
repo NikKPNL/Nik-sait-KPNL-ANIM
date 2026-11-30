@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title> СМАЙЛИК ТА БАНЕР</title>
+<link rel="stylesheet" type="text/css" href="style.css">
+<meta name="viewport" content="width=device-width">
+</head>
+<body>
+    <main class="scene">
+  <h2>Мій анімований смайлик</h2>
+  <div class="smile">😎</div>
+</main>
+<div class="banner">
+  <h2 class="title">Разом створемо майбутнє!</h2>
+  <p class="description">Навчаймося! Досліджуємо! Створюємо! Разом З КПНЛ </p>
+  <button class="btn">Дізнатися більше</button>
+</div>
+</body>
+</html>
